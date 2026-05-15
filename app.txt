@@ -1,2 +1,1 @@
-Hello DevSecOps
 Welcome to DevSecOps Training
